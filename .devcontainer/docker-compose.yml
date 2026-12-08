@@ -1,0 +1,16 @@
+services:
+  firefox:
+    image: lscr.io/linuxserver/firefox:latest
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Kuwait
+      - CUSTOM_USER=admin
+      - PASSWORD=changeme
+    volumes:
+      - ./firefox-profile:/config
+    ports:
+      - "3000:3000"
+    shm_size: "1gb"
