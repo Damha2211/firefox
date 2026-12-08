@@ -1,0 +1,13 @@
+{
+  "name": "Cloud Firefox",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "firefox",
+  "workspaceFolder": "/config",
+  "forwardPorts":,
+  "portsAttributes": {
+    "3000": {
+      "label": "Firefox Browser",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
